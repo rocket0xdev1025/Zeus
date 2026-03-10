@@ -1,0 +1,504 @@
+.elementor-8 .elementor-element.elementor-element-2271ee5 {
+  --display: flex;
+  --flex-direction: column;
+  --container-widget-width: 100%;
+  --container-widget-height: initial;
+  --container-widget-flex-grow: 0;
+  --container-widget-align-self: initial;
+  --flex-wrap-mobile: wrap;
+  --background-transition: 0.3s;
+  --overlay-opacity: 0.5;
+}
+.elementor-8
+  .elementor-element.elementor-element-2271ee5:not(.elementor-motion-effects-element-type-background),
+.elementor-8
+  .elementor-element.elementor-element-2271ee5
+  > .elementor-motion-effects-container
+  > .elementor-motion-effects-layer {
+  background-color: #000000;
+}
+.elementor-8 .elementor-element.elementor-element-2271ee5::before,
+.elementor-8
+  .elementor-element.elementor-element-2271ee5
+  > .elementor-background-video-container::before,
+.elementor-8
+  .elementor-element.elementor-element-2271ee5
+  > .e-con-inner
+  > .elementor-background-video-container::before,
+.elementor-8
+  .elementor-element.elementor-element-2271ee5
+  > .elementor-background-slideshow::before,
+.elementor-8
+  .elementor-element.elementor-element-2271ee5
+  > .e-con-inner
+  > .elementor-background-slideshow::before,
+.elementor-8
+  .elementor-element.elementor-element-2271ee5
+  > .elementor-motion-effects-container
+  > .elementor-motion-effects-layer::before {
+  --background-overlay: "";
+  background-color: transparent;
+  background-image: linear-gradient(180deg, #1a1e3300 0%, #1a1e33 100%);
+}
+.elementor-8 .elementor-element.elementor-element-2271ee5,
+.elementor-8 .elementor-element.elementor-element-2271ee5::before {
+  --border-transition: 0.3s;
+}
+.elementor-8 .elementor-element.elementor-element-5a186c7 {
+  --spacer-size: 307px;
+}
+.elementor-8 .elementor-element.elementor-element-9604dc0 {
+  --display: flex;
+  --justify-content: center;
+  --align-items: center;
+  --container-widget-width: calc(
+    (1 - var(--container-widget-flex-grow)) * 100%
+  );
+  --background-transition: 0.3s;
+  --z-index: 2;
+}
+.elementor-8 .elementor-element.elementor-element-29a438b {
+  text-align: center;
+}
+.elementor-8
+  .elementor-element.elementor-element-29a438b
+  .elementor-heading-title {
+  color: #ffffff;
+  font-family: "Cinzel", Sans-serif;
+  font-size: 85px;
+  font-weight: 500;
+}
+.elementor-8 .elementor-element.elementor-element-875904c {
+  --spacer-size: 41px;
+}
+.elementor-8 .elementor-element.elementor-element-19b5e7a {
+  --display: flex;
+  --flex-direction: column;
+  --container-widget-width: 100%;
+  --container-widget-height: initial;
+  --container-widget-flex-grow: 0;
+  --container-widget-align-self: initial;
+  --flex-wrap-mobile: wrap;
+  --background-transition: 0.3s;
+  --overlay-opacity: 1;
+  --margin-top: -180px;
+  --margin-bottom: 0px;
+  --margin-left: 0px;
+  --margin-right: 0px;
+}
+.elementor-8
+  .elementor-element.elementor-element-19b5e7a:not(.elementor-motion-effects-element-type-background),
+.elementor-8
+  .elementor-element.elementor-element-19b5e7a
+  > .elementor-motion-effects-container
+  > .elementor-motion-effects-layer {
+  background-image: url("/wp-content/uploads/2026/03/EQQ.png");
+  background-position: top center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.elementor-8 .elementor-element.elementor-element-19b5e7a::before,
+.elementor-8
+  .elementor-element.elementor-element-19b5e7a
+  > .elementor-background-video-container::before,
+.elementor-8
+  .elementor-element.elementor-element-19b5e7a
+  > .e-con-inner
+  > .elementor-background-video-container::before,
+.elementor-8
+  .elementor-element.elementor-element-19b5e7a
+  > .elementor-background-slideshow::before,
+.elementor-8
+  .elementor-element.elementor-element-19b5e7a
+  > .e-con-inner
+  > .elementor-background-slideshow::before,
+.elementor-8
+  .elementor-element.elementor-element-19b5e7a
+  > .elementor-motion-effects-container
+  > .elementor-motion-effects-layer::before {
+  --background-overlay: "";
+  background-color: transparent;
+  background-image: linear-gradient(180deg, #02010900 20%, #020109 100%);
+}
+.elementor-8 .elementor-element.elementor-element-19b5e7a,
+.elementor-8 .elementor-element.elementor-element-19b5e7a::before {
+  --border-transition: 0.3s;
+}
+.elementor-8 .elementor-element.elementor-element-474fcef {
+  --spacer-size: 183px;
+}
+.elementor-8 .elementor-element.elementor-element-079270c {
+  --display: flex;
+  --background-transition: 0.3s;
+}
+.elementor-8 .elementor-element.elementor-element-b2fc53b {
+  text-align: center;
+}
+.elementor-8
+  .elementor-element.elementor-element-b2fc53b
+  .elementor-heading-title {
+  color: #ffffff;
+  font-family: "Cinzel", Sans-serif;
+  font-size: 80px;
+  font-weight: 500;
+}
+.elementor-8
+  .elementor-element.elementor-element-c6cde90
+  > .elementor-widget-container {
+  margin: -50px 0px 0px 0px;
+}
+.elementor-8 .elementor-element.elementor-element-c6cde90 img {
+  max-width: 42%;
+}
+.elementor-8
+  .elementor-element.elementor-element-b10751d
+  > .elementor-widget-container {
+  margin: -70px 0px 0px 0px;
+}
+.elementor-8 .elementor-element.elementor-element-b10751d {
+  text-align: center;
+}
+.elementor-8
+  .elementor-element.elementor-element-b10751d
+  .elementor-heading-title {
+  color: #ffffff;
+  font-family: "Darker Grotesque", Sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+}
+.elementor-8 .elementor-element.elementor-element-98d63ac {
+  --display: flex;
+  --background-transition: 0.3s;
+}
+.elementor-8 .elementor-element.elementor-element-06afa4f {
+  --spacer-size: 50px;
+}
+.elementor-8 .elementor-element.elementor-element-752ac4f {
+  --display: flex;
+  --flex-direction: column;
+  --container-widget-width: 100%;
+  --container-widget-height: initial;
+  --container-widget-flex-grow: 0;
+  --container-widget-align-self: initial;
+  --flex-wrap-mobile: wrap;
+  --background-transition: 0.3s;
+  --overlay-opacity: 1;
+}
+.elementor-8 .elementor-element.elementor-element-752ac4f::before,
+.elementor-8
+  .elementor-element.elementor-element-752ac4f
+  > .elementor-background-video-container::before,
+.elementor-8
+  .elementor-element.elementor-element-752ac4f
+  > .e-con-inner
+  > .elementor-background-video-container::before,
+.elementor-8
+  .elementor-element.elementor-element-752ac4f
+  > .elementor-background-slideshow::before,
+.elementor-8
+  .elementor-element.elementor-element-752ac4f
+  > .e-con-inner
+  > .elementor-background-slideshow::before,
+.elementor-8
+  .elementor-element.elementor-element-752ac4f
+  > .elementor-motion-effects-container
+  > .elementor-motion-effects-layer::before {
+  background-image: url("/wp-content/uploads/2026/03/Asset-5.png");
+  --background-overlay: "";
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.elementor-8
+  .elementor-element.elementor-element-752ac4f:not(.elementor-motion-effects-element-type-background),
+.elementor-8
+  .elementor-element.elementor-element-752ac4f
+  > .elementor-motion-effects-container
+  > .elementor-motion-effects-layer {
+  background-color: #020109;
+}
+.elementor-8 .elementor-element.elementor-element-752ac4f,
+.elementor-8 .elementor-element.elementor-element-752ac4f::before {
+  --border-transition: 0.3s;
+}
+.elementor-8 .elementor-element.elementor-element-00650dc {
+  --spacer-size: 50px;
+}
+.elementor-8 .elementor-element.elementor-element-2ffc364 {
+  --display: flex;
+  --background-transition: 0.3s;
+}
+.elementor-8 .elementor-element.elementor-element-322701a {
+  text-align: center;
+}
+.elementor-8
+  .elementor-element.elementor-element-322701a
+  .elementor-heading-title {
+  color: #ffffff;
+  font-family: "Cinzel", Sans-serif;
+  font-size: 80px;
+  font-weight: 500;
+}
+.elementor-8 .elementor-element.elementor-element-1f4cf3f {
+  --spacer-size: 50px;
+}
+.elementor-8 .elementor-element.elementor-element-a7d9d96 {
+  --display: flex;
+  --flex-direction: column;
+  --container-widget-width: 100%;
+  --container-widget-height: initial;
+  --container-widget-flex-grow: 0;
+  --container-widget-align-self: initial;
+  --flex-wrap-mobile: wrap;
+  --background-transition: 0.3s;
+  --overlay-opacity: 1;
+}
+.elementor-8 .elementor-element.elementor-element-a7d9d96::before,
+.elementor-8
+  .elementor-element.elementor-element-a7d9d96
+  > .elementor-background-video-container::before,
+.elementor-8
+  .elementor-element.elementor-element-a7d9d96
+  > .e-con-inner
+  > .elementor-background-video-container::before,
+.elementor-8
+  .elementor-element.elementor-element-a7d9d96
+  > .elementor-background-slideshow::before,
+.elementor-8
+  .elementor-element.elementor-element-a7d9d96
+  > .e-con-inner
+  > .elementor-background-slideshow::before,
+.elementor-8
+  .elementor-element.elementor-element-a7d9d96
+  > .elementor-motion-effects-container
+  > .elementor-motion-effects-layer::before {
+  background-image: url("/wp-content/uploads/2026/03/afsrg.png");
+  --background-overlay: "";
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.elementor-8
+  .elementor-element.elementor-element-a7d9d96:not(.elementor-motion-effects-element-type-background),
+.elementor-8
+  .elementor-element.elementor-element-a7d9d96
+  > .elementor-motion-effects-container
+  > .elementor-motion-effects-layer {
+  background-color: #020109;
+}
+.elementor-8 .elementor-element.elementor-element-a7d9d96,
+.elementor-8 .elementor-element.elementor-element-a7d9d96::before {
+  --border-transition: 0.3s;
+}
+.elementor-8 .elementor-element.elementor-element-9221e96 {
+  --spacer-size: 50px;
+}
+.elementor-8 .elementor-element.elementor-element-eb736e0 {
+  --display: flex;
+  --background-transition: 0.3s;
+}
+.elementor-8 .elementor-element.elementor-element-84a7b45 {
+  text-align: center;
+}
+.elementor-8
+  .elementor-element.elementor-element-84a7b45
+  .elementor-heading-title {
+  color: #ffffff;
+  font-family: "Cinzel", Sans-serif;
+  font-size: 80px;
+  font-weight: 500;
+}
+.elementor-8
+  .elementor-element.elementor-element-d6cd758
+  > .elementor-widget-container {
+  margin: -100px 0px 0px 0px;
+}
+.elementor-8 .elementor-element.elementor-element-d6cd758 img {
+  max-width: 60%;
+}
+.elementor-8 .elementor-element.elementor-element-7abc5e5 {
+  --spacer-size: 50px;
+}
+.elementor-8 .elementor-element.elementor-element-a5ec9b9 {
+  --display: flex;
+  --flex-direction: column;
+  --container-widget-width: 100%;
+  --container-widget-height: initial;
+  --container-widget-flex-grow: 0;
+  --container-widget-align-self: initial;
+  --flex-wrap-mobile: wrap;
+  --background-transition: 0.3s;
+  --overlay-opacity: 1;
+}
+.elementor-8
+  .elementor-element.elementor-element-a5ec9b9:not(.elementor-motion-effects-element-type-background),
+.elementor-8
+  .elementor-element.elementor-element-a5ec9b9
+  > .elementor-motion-effects-container
+  > .elementor-motion-effects-layer {
+  background-color: #020109;
+}
+.elementor-8 .elementor-element.elementor-element-a5ec9b9::before,
+.elementor-8
+  .elementor-element.elementor-element-a5ec9b9
+  > .elementor-background-video-container::before,
+.elementor-8
+  .elementor-element.elementor-element-a5ec9b9
+  > .e-con-inner
+  > .elementor-background-video-container::before,
+.elementor-8
+  .elementor-element.elementor-element-a5ec9b9
+  > .elementor-background-slideshow::before,
+.elementor-8
+  .elementor-element.elementor-element-a5ec9b9
+  > .e-con-inner
+  > .elementor-background-slideshow::before,
+.elementor-8
+  .elementor-element.elementor-element-a5ec9b9
+  > .elementor-motion-effects-container
+  > .elementor-motion-effects-layer::before {
+  --background-overlay: "";
+  background-color: transparent;
+  background-image: linear-gradient(180deg, #020109 0%, #02010994 100%);
+}
+.elementor-8 .elementor-element.elementor-element-a5ec9b9,
+.elementor-8 .elementor-element.elementor-element-a5ec9b9::before {
+  --border-transition: 0.3s;
+}
+.elementor-8 .elementor-element.elementor-element-89f49e4 {
+  --spacer-size: 242px;
+}
+.elementor-8 .elementor-element.elementor-element-8a086ac {
+  --display: flex;
+  --background-transition: 0.3s;
+}
+.elementor-8 .elementor-element.elementor-element-4215e58 {
+  text-align: center;
+}
+.elementor-8
+  .elementor-element.elementor-element-4215e58
+  .elementor-heading-title {
+  color: #ffffff;
+  font-family: "Cinzel", Sans-serif;
+  font-size: 80px;
+  font-weight: 500;
+}
+.elementor-8 .elementor-element.elementor-element-b39ebd2 {
+  text-align: center;
+}
+.elementor-8
+  .elementor-element.elementor-element-b39ebd2
+  .elementor-heading-title {
+  color: #ffffff;
+  font-family: "Darker Grotesque", Sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+}
+.elementor-8 .elementor-element.elementor-element-4dcd2c8 {
+  --spacer-size: 50px;
+}
+.elementor-8 .elementor-element.elementor-element-d69b9ba {
+  --display: flex;
+  --background-transition: 0.3s;
+}
+.elementor-8 .elementor-element.elementor-element-3228d41 {
+  text-align: center;
+}
+.elementor-8
+  .elementor-element.elementor-element-3228d41
+  .elementor-heading-title {
+  color: #ffffff6b;
+  font-family: "Darker Grotesque", Sans-serif;
+  font-size: 17px;
+  font-weight: 400;
+}
+@media (max-width: 767px) {
+  .elementor-8
+    .elementor-element.elementor-element-29a438b
+    .elementor-heading-title {
+    font-size: 62px;
+  }
+  .elementor-8
+    .elementor-element.elementor-element-b2fc53b
+    .elementor-heading-title {
+    font-size: 47px;
+  }
+  .elementor-8 .elementor-element.elementor-element-c6cde90 img {
+    max-width: 89%;
+  }
+  .elementor-8
+    .elementor-element.elementor-element-322701a
+    .elementor-heading-title {
+    font-size: 42px;
+  }
+  .elementor-8
+    .elementor-element.elementor-element-84a7b45
+    .elementor-heading-title {
+    font-size: 44px;
+  }
+  .elementor-8
+    .elementor-element.elementor-element-d6cd758
+    > .elementor-widget-container {
+    margin: -50px 0px 0px 0px;
+  }
+  .elementor-8 .elementor-element.elementor-element-d6cd758 img {
+    max-width: 91%;
+  }
+  .elementor-8
+    .elementor-element.elementor-element-4215e58
+    .elementor-heading-title {
+    font-size: 46px;
+  }
+} /* Start custom CSS for heading, class: .elementor-element-29a438b */
+.lightning-text {
+  position: relative;
+
+  color: #ffffff;
+
+  text-shadow: 0 0 6px #fff, 0 0 12px #fff, 0 0 24px #fff;
+
+  animation: lightningFlicker 2.5s infinite;
+}
+
+/* lightning flash */
+
+@keyframes lightningFlicker {
+  0% {
+    opacity: 1;
+    text-shadow: 0 0 6px #fff, 0 0 12px #fff, 0 0 24px #fff;
+  }
+
+  4% {
+    opacity: 0.4;
+  }
+
+  6% {
+    opacity: 1;
+    text-shadow: 0 0 12px #fff, 0 0 24px #fff, 0 0 40px #fff;
+  }
+
+  8% {
+    opacity: 0.6;
+  }
+
+  10% {
+    opacity: 1;
+  }
+
+  60% {
+    opacity: 1;
+  }
+
+  62% {
+    opacity: 0.3;
+  }
+
+  64% {
+    opacity: 1;
+    text-shadow: 0 0 14px #fff, 0 0 28px #fff, 0 0 50px #fff;
+  }
+
+  100% {
+    opacity: 1;
+  }
+} /* End custom CSS */
